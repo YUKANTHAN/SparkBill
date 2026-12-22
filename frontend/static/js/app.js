@@ -587,7 +587,7 @@ async function saveProduct() {
         return;
     }
 
-    const data = { sku, name, category, stock_quantity: 0, price };
+    const data = { sku, name, category, price };
 
     try {
         let res;

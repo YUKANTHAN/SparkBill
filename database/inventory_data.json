@@ -4,9 +4,6 @@
     "name": "2 3/4'' KURUVI CRACKERS",
     "description": "1 PKT - 2 3/4'' KURUVI CRACKERS",
     "price": 9.0,
-    "cost_price": 5.85,
-    "mrp": 45.0,
-    "stock_quantity": 100,
     "category": "One Sound Crackers"
   },
   {
@@ -14,9 +11,6 @@
     "name": "3.5'' SPIDERMAN CRACKERS 3.5",
     "description": "1 PKT - 3.5'' SPIDERMAN CRACKERS 3.5",
     "price": 15.0,
-    "cost_price": 9.75,
-    "mrp": 75.0,
-    "stock_quantity": 100,
     "category": "One Sound Crackers"
   },
   {
@@ -24,9 +18,6 @@
     "name": "4'' LAKSHMI CRACKERS",
     "description": "1 PKT - 4'' LAKSHMI CRACKERS",
     "price": 22.0,
-    "cost_price": 14.3,
-    "mrp": 110.0,
-    "stock_quantity": 100,
     "category": "One Sound Crackers"
   },
   {
@@ -34,9 +25,6 @@
     "name": "(10 PLY) 4'' GOLD LAKSHMI DELUXE",
     "description": "1 PKT - (10 PLY) 4'' GOLD LAKSHMI DELUXE",
     "price": 38.0,
-    "cost_price": 24.7,
-    "mrp": 190.0,
-    "stock_quantity": 100,
     "category": "One Sound Crackers"
   },
   {
@@ -44,9 +32,6 @@
     "name": "(12 PLY) 4'' MEGA DELUXE GANESH",
     "description": "1 PKT - (12 PLY) 4'' MEGA DELUXE GANESH",
     "price": 40.0,
-    "cost_price": 26.0,
-    "mrp": 200.0,
-    "stock_quantity": 100,
     "category": "One Sound Crackers"
   },
   {
@@ -54,9 +39,6 @@
     "name": "5'' LAKSHMI CRACKERS",
     "description": "1 PKT - 5'' LAKSHMI CRACKERS",
     "price": 55.0,
-    "cost_price": 35.75,
-    "mrp": 275.0,
-    "stock_quantity": 100,
     "category": "One Sound Crackers"
   },
   {
@@ -64,9 +46,6 @@
     "name": "6'' LAKSHMI CRACKERS",
     "description": "1 PKT - 6'' LAKSHMI CRACKERS",
     "price": 70.0,
-    "cost_price": 45.5,
-    "mrp": 350.0,
-    "stock_quantity": 100,
     "category": "One Sound Crackers"
   },
   {
@@ -74,9 +53,6 @@
     "name": "2 SOUND CRACKERS",
     "description": "1 PKT - 2 SOUND CRACKERS",
     "price": 35.0,
-    "cost_price": 22.75,
-    "mrp": 175.0,
-    "stock_quantity": 100,
     "category": "One Sound Crackers"
   },
   {
@@ -84,9 +60,6 @@
     "name": "(25 PCS) 10.5'' GROUND CHAKKAR BIG 10.5",
     "description": "1 PKT - (25 PCS) 10.5'' GROUND CHAKKAR BIG 10.5",
     "price": 95.0,
-    "cost_price": 61.75,
-    "mrp": 475.0,
-    "stock_quantity": 100,
     "category": "Ground Chakkars"
   },
   {
@@ -94,9 +67,6 @@
     "name": "(10 PCS) 10.5'' GROUND CHAKKAR BIG 10.5",
     "description": "1 PKT - (10 PCS) 10.5'' GROUND CHAKKAR BIG 10.5",
     "price": 45.0,
-    "cost_price": 29.25,
-    "mrp": 225.0,
-    "stock_quantity": 100,
     "category": "Ground Chakkars"
   },
   {
@@ -104,9 +74,6 @@
     "name": "(10 PCS) 15'' GROUND CHAKKAR ASHOKA",
     "description": "1 PKT - (10 PCS) 15'' GROUND CHAKKAR ASHOKA",
     "price": 60.0,
-    "cost_price": 39.0,
-    "mrp": 300.0,
-    "stock_quantity": 100,
     "category": "Ground Chakkars"
   },
   {
@@ -114,9 +81,6 @@
     "name": "(10 PCS) 21'' GROUND CHAKKAR SPECIAL",
     "description": "1 PKT - (10 PCS) 21'' GROUND CHAKKAR SPECIAL",
     "price": 80.0,
-    "cost_price": 52.0,
-    "mrp": 400.0,
-    "stock_quantity": 100,
     "category": "Ground Chakkars"
   },
   {
@@ -124,9 +88,6 @@
     "name": "(10 PCS) 31'' GROUND CHAKKAR DELUXE",
     "description": "1 PKT - (10 PCS) 31'' GROUND CHAKKAR DELUXE",
     "price": 150.0,
-    "cost_price": 97.5,
-    "mrp": 750.0,
-    "stock_quantity": 100,
     "category": "Ground Chakkars"
   },
   {
@@ -134,9 +95,6 @@
     "name": "(WINDOW PACK) (10 PCS) SPINNER SPECIAL",
     "description": "1 PKT - (WINDOW PACK) (10 PCS) SPINNER SPECIAL",
     "price": 160.0,
-    "cost_price": 104.0,
-    "mrp": 800.0,
-    "stock_quantity": 100,
     "category": "Spinner Chakkars"
   },
   {
@@ -144,9 +102,6 @@
     "name": "(WINDOW PACK) (10 PCS) SPINNER SUPER DELUXE",
     "description": "1 PKT - (WINDOW PACK) (10 PCS) SPINNER SUPER DELUXE",
     "price": 195.0,
-    "cost_price": 126.75,
-    "mrp": 975.0,
-    "stock_quantity": 100,
     "category": "Spinner Chakkars"
   },
   {
@@ -154,9 +109,6 @@
     "name": "(10 PCS) FLOWER POTS SMALL",
     "description": "1 PKT - (10 PCS) FLOWER POTS SMALL",
     "price": 60.0,
-    "cost_price": 39.0,
-    "mrp": 300.0,
-    "stock_quantity": 100,
     "category": "Flower Pots"
   },
   {
@@ -164,9 +116,6 @@
     "name": "(10 PCS) FLOWER POTS BIG",
     "description": "1 PKT - (10 PCS) FLOWER POTS BIG",
     "price": 70.0,
-    "cost_price": 45.5,
-    "mrp": 350.0,
-    "stock_quantity": 100,
     "category": "Flower Pots"
   },
   {
@@ -174,9 +123,6 @@
     "name": "(10 PCS) FLOWER POTS SPECIAL",
     "description": "1 PKT - (10 PCS) FLOWER POTS SPECIAL",
     "price": 80.0,
-    "cost_price": 52.0,
-    "mrp": 400.0,
-    "stock_quantity": 100,
     "category": "Flower Pots"
   },
   {
@@ -184,9 +130,6 @@
     "name": "(10 PCS) FLOWER POTS ASOKA",
     "description": "1 PKT - (10 PCS) FLOWER POTS ASOKA",
     "price": 100.0,
-    "cost_price": 65.0,
-    "mrp": 500.0,
-    "stock_quantity": 100,
     "category": "Flower Pots"
   },
   {
@@ -194,9 +137,6 @@
     "name": "(10 PCS) COLOUR KOTI",
     "description": "1 PKT - (10 PCS) COLOUR KOTI",
     "price": 200.0,
-    "cost_price": 130.0,
-    "mrp": 1000.0,
-    "stock_quantity": 100,
     "category": "Flower Pots"
   },
   {
@@ -204,9 +144,6 @@
     "name": "(5 PCS) FLOWER POTS DELUXE",
     "description": "1 PKT - (5 PCS) FLOWER POTS DELUXE",
     "price": 220.0,
-    "cost_price": 143.0,
-    "mrp": 1100.0,
-    "stock_quantity": 100,
     "category": "Flower Pots"
   },
   {
@@ -214,9 +151,6 @@
     "name": "(2 PCS) FLOWER POTS SUPER DELUXE",
     "description": "1 PKT - (2 PCS) FLOWER POTS SUPER DELUXE",
     "price": 150.0,
-    "cost_price": 97.5,
-    "mrp": 750.0,
-    "stock_quantity": 100,
     "category": "Flower Pots"
   },
   {
@@ -224,9 +158,6 @@
     "name": "(UV PACK) (10 PCS) COLOUR KOTI DELUXE",
     "description": "1 PKT - (UV PACK) (10 PCS) COLOUR KOTI DELUXE",
     "price": 390.0,
-    "cost_price": 253.5,
-    "mrp": 1950.0,
-    "stock_quantity": 100,
     "category": "Flower Pots"
   },
   {
@@ -234,9 +165,6 @@
     "name": "(WINDOW PACK) (5 PCS) TRI COLOUR FOUNTAIN",
     "description": "1 PKT - (WINDOW PACK) (5 PCS) TRI COLOUR FOUNTAIN",
     "price": 300.0,
-    "cost_price": 195.0,
-    "mrp": 1500.0,
-    "stock_quantity": 100,
     "category": "Flower Pots"
   },
   {
@@ -244,9 +172,6 @@
     "name": "(UV PACK LONG BOX) (10 PCS) NOVA POTS",
     "description": "1 PKT - (UV PACK LONG BOX) (10 PCS) NOVA POTS",
     "price": 290.0,
-    "cost_price": 188.5,
-    "mrp": 1450.0,
-    "stock_quantity": 100,
     "category": "Flower Pots"
   },
   {
@@ -254,9 +179,6 @@
     "name": "(10 PCS) HYDRO ATOM",
     "description": "1 PKT - (10 PCS) HYDRO ATOM",
     "price": 70.0,
-    "cost_price": 45.5,
-    "mrp": 350.0,
-    "stock_quantity": 100,
     "category": "Atom Bomb"
   },
   {
@@ -264,9 +186,6 @@
     "name": "(10 PCS) KING BOMB",
     "description": "1 PKT - (10 PCS) KING BOMB",
     "price": 80.0,
-    "cost_price": 52.0,
-    "mrp": 400.0,
-    "stock_quantity": 100,
     "category": "Atom Bomb"
   },
   {
@@ -274,9 +193,6 @@
     "name": "(CLASSIC BOMB) (10 PCS) MEGA FLASH",
     "description": "1 PKT - (CLASSIC BOMB) (10 PCS) MEGA FLASH",
     "price": 105.0,
-    "cost_price": 68.25,
-    "mrp": 525.0,
-    "stock_quantity": 100,
     "category": "Atom Bomb"
   },
   {
@@ -284,9 +200,6 @@
     "name": "(10 PCS) BULLET BOMB",
     "description": "1 PKT - (10 PCS) BULLET BOMB",
     "price": 30.0,
-    "cost_price": 19.5,
-    "mrp": 150.0,
-    "stock_quantity": 100,
     "category": "Atom Bomb"
   },
   {
@@ -294,9 +207,6 @@
     "name": "(10 PCS) MEGA BULLET",
     "description": "1 PKT - (10 PCS) MEGA BULLET",
     "price": 45.0,
-    "cost_price": 29.25,
-    "mrp": 225.0,
-    "stock_quantity": 100,
     "category": "Atom Bomb"
   },
   {
@@ -304,9 +214,6 @@
     "name": "PAPER BOMB 1/4 kg",
     "description": "1 PKT - PAPER BOMB 1/4 kg",
     "price": 50.0,
-    "cost_price": 32.5,
-    "mrp": 250.0,
-    "stock_quantity": 100,
     "category": "Paper Bomb"
   },
   {
@@ -314,9 +221,6 @@
     "name": "PAPER BOMB (1PCS) 1/2 kg",
     "description": "1 PKT - PAPER BOMB (1PCS) 1/2 kg",
     "price": 100.0,
-    "cost_price": 65.0,
-    "mrp": 500.0,
-    "stock_quantity": 100,
     "category": "Paper Bomb"
   },
   {
@@ -324,9 +228,6 @@
     "name": "PAPER BOMB (1PCS) 1KG",
     "description": "1 PKT - PAPER BOMB (1PCS) 1KG",
     "price": 190.0,
-    "cost_price": 123.5,
-    "mrp": 950.0,
-    "stock_quantity": 100,
     "category": "Paper Bomb"
   },
   {
@@ -334,9 +235,6 @@
     "name": "(10 PCS) BABY ROCKET",
     "description": "1 PKT - (10 PCS) BABY ROCKET",
     "price": 40.0,
-    "cost_price": 26.0,
-    "mrp": 200.0,
-    "stock_quantity": 100,
     "category": "Rockets"
   },
   {
@@ -344,9 +242,6 @@
     "name": "(10 PCS) COLOUR ROCKET",
     "description": "1 PKT - (10 PCS) COLOUR ROCKET",
     "price": 70.0,
-    "cost_price": 45.5,
-    "mrp": 350.0,
-    "stock_quantity": 100,
     "category": "Rockets"
   },
   {
@@ -354,9 +249,6 @@
     "name": "(10 PCS) ROCKET BOMB",
     "description": "1 PKT - (10 PCS) ROCKET BOMB",
     "price": 70.0,
-    "cost_price": 45.5,
-    "mrp": 350.0,
-    "stock_quantity": 100,
     "category": "Rockets"
   },
   {
@@ -364,9 +256,6 @@
     "name": "(10 PCS) LUNIK ROCKET",
     "description": "1 PKT - (10 PCS) LUNIK ROCKET",
     "price": 120.0,
-    "cost_price": 78.0,
-    "mrp": 600.0,
-    "stock_quantity": 100,
     "category": "Rockets"
   },
   {
@@ -374,9 +263,6 @@
     "name": "(10 PCS) 2 SOUND ROCKET",
     "description": "1 PKT - (10 PCS) 2 SOUND ROCKET",
     "price": 150.0,
-    "cost_price": 97.5,
-    "mrp": 750.0,
-    "stock_quantity": 100,
     "category": "Rockets"
   },
   {
@@ -384,9 +270,6 @@
     "name": "(GRIVAR BAG) (100 PCS) COLOUR RED BIJILI",
     "description": "1 PKT - (GRIVAR BAG) (100 PCS) COLOUR RED BIJILI",
     "price": 30.0,
-    "cost_price": 19.5,
-    "mrp": 150.0,
-    "stock_quantity": 100,
     "category": "Bijili Crackers"
   },
   {
@@ -394,9 +277,6 @@
     "name": "(GRIVAR BAG) (100 PCS) COLOUR STRIPED BIJILI",
     "description": "1 PKT - (GRIVAR BAG) (100 PCS) COLOUR STRIPED BIJILI",
     "price": 35.0,
-    "cost_price": 22.75,
-    "mrp": 175.0,
-    "stock_quantity": 100,
     "category": "Bijili Crackers"
   },
   {
@@ -404,9 +284,6 @@
     "name": "(10 PCS) 1 1/2'' TWINKLING STAR 1 1/2''",
     "description": "1 PKT - (10 PCS) 1 1/2'' TWINKLING STAR 1 1/2''",
     "price": 30.0,
-    "cost_price": 19.5,
-    "mrp": 150.0,
-    "stock_quantity": 100,
     "category": "Twinkling Star"
   },
   {
@@ -414,9 +291,6 @@
     "name": "(10 PCS) 4'' TWINKLING STAR",
     "description": "1 PKT - (10 PCS) 4'' TWINKLING STAR",
     "price": 75.0,
-    "cost_price": 48.75,
-    "mrp": 375.0,
-    "stock_quantity": 100,
     "category": "Twinkling Star"
   },
   {
@@ -424,9 +298,6 @@
     "name": "(10 PCS) 7'' PENCIL",
     "description": "1 PKT - (10 PCS) 7'' PENCIL",
     "price": 25.0,
-    "cost_price": 16.25,
-    "mrp": 125.0,
-    "stock_quantity": 100,
     "category": "Pencils"
   },
   {
@@ -434,9 +305,6 @@
     "name": "(10 PCS) 10'' PENCIL",
     "description": "1 PKT - (10 PCS) 10'' PENCIL",
     "price": 70.0,
-    "cost_price": 45.5,
-    "mrp": 350.0,
-    "stock_quantity": 100,
     "category": "Pencils"
   },
   {
@@ -444,9 +312,6 @@
     "name": "(10 PCS) ASSORTED CARTOON",
     "description": "1 PKT - (10 PCS) ASSORTED CARTOON",
     "price": 40.0,
-    "cost_price": 26.0,
-    "mrp": 200.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -454,9 +319,6 @@
     "name": "(5 PCS) DANCING WHEEL",
     "description": "1 PKT - (5 PCS) DANCING WHEEL",
     "price": 70.0,
-    "cost_price": 45.5,
-    "mrp": 350.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -464,9 +326,6 @@
     "name": "(5 PCS) FLOWER BOMB",
     "description": "1 PKT - (5 PCS) FLOWER BOMB",
     "price": 75.0,
-    "cost_price": 48.75,
-    "mrp": 375.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -474,9 +333,6 @@
     "name": "(5 pcs) COLOUR FALLS/RAIN",
     "description": "1 PKT - (5 pcs) COLOUR FALLS/RAIN",
     "price": 100.0,
-    "cost_price": 65.0,
-    "mrp": 500.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -484,9 +340,6 @@
     "name": "(5 pcs) BAMBARAM",
     "description": "1 PKT - (5 pcs) BAMBARAM",
     "price": 100.0,
-    "cost_price": 65.0,
-    "mrp": 500.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -494,9 +347,6 @@
     "name": "(5 pcs) DRONE",
     "description": "1 PKT - (5 pcs) DRONE",
     "price": 180.0,
-    "cost_price": 117.0,
-    "mrp": 900.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -504,9 +354,6 @@
     "name": "(10 pcs) BUTTERFLY",
     "description": "1 PKT - (10 pcs) BUTTERFLY",
     "price": 120.0,
-    "cost_price": 78.0,
-    "mrp": 600.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -514,9 +361,6 @@
     "name": "(HELICOPTER) (5 pcs) SKY FORCE",
     "description": "1 PKT - (HELICOPTER) (5 pcs) SKY FORCE",
     "price": 160.0,
-    "cost_price": 104.0,
-    "mrp": 800.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -524,9 +368,6 @@
     "name": "(10 pcs) RICH GOLD FLOWER (SANE)",
     "description": "1 PKT - (10 pcs) RICH GOLD FLOWER (SANE)",
     "price": 60.0,
-    "cost_price": 39.0,
-    "mrp": 300.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -534,9 +375,6 @@
     "name": "(5 pcs) COCUKOO FEATHER",
     "description": "1 PKT - (5 pcs) COCUKOO FEATHER",
     "price": 120.0,
-    "cost_price": 78.0,
-    "mrp": 600.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -544,9 +382,6 @@
     "name": "(5 pcs) LOTUS/FLORA",
     "description": "1 PKT - (5 pcs) LOTUS/FLORA",
     "price": 190.0,
-    "cost_price": 123.5,
-    "mrp": 950.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -554,9 +389,6 @@
     "name": "(5 pcs) MAGIC GOLD/GOLDEN GLOBE",
     "description": "1 PKT - (5 pcs) MAGIC GOLD/GOLDEN GLOBE",
     "price": 105.0,
-    "cost_price": 68.25,
-    "mrp": 525.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -564,9 +396,6 @@
     "name": "(2 pcs) SIREN",
     "description": "1 PKT - (2 pcs) SIREN",
     "price": 190.0,
-    "cost_price": 123.5,
-    "mrp": 950.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -574,9 +403,6 @@
     "name": "(PAPER FOUNTAIN) (2 pcs) JEE BHOOM BAA",
     "description": "1 PKT - (PAPER FOUNTAIN) (2 pcs) JEE BHOOM BAA",
     "price": 360.0,
-    "cost_price": 234.0,
-    "mrp": 1800.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -584,9 +410,6 @@
     "name": "(5 pcs) SPIDER",
     "description": "1 PKT - (5 pcs) SPIDER",
     "price": 160.0,
-    "cost_price": 104.0,
-    "mrp": 800.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -594,9 +417,6 @@
     "name": "(CRACKLING PENCIL)(2 pcs) POP CORN/STAR RAIN",
     "description": "1 PKT - (CRACKLING PENCIL)(2 pcs) POP CORN/STAR RAIN",
     "price": 200.0,
-    "cost_price": 130.0,
-    "mrp": 1000.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -604,9 +424,6 @@
     "name": "(COLD PYTO PENCIL) (2 pcs) BABY CORN-H 2 O- H 2 O",
     "description": "1 PKT - (COLD PYTO PENCIL) (2 pcs) BABY CORN-H 2 O- H 2 O",
     "price": 200.0,
-    "cost_price": 130.0,
-    "mrp": 1000.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -614,9 +431,6 @@
     "name": "(5 pcs) ASRAFI GOLD",
     "description": "1 PKT - (5 pcs) ASRAFI GOLD",
     "price": 100.0,
-    "cost_price": 65.0,
-    "mrp": 500.0,
-    "stock_quantity": 100,
     "category": "Fancy Novelties"
   },
   {
@@ -624,9 +438,6 @@
     "name": "(CRACKLING) (1 Pce) BIG FOUNTAIN",
     "description": "1 PKT - (CRACKLING) (1 Pce) BIG FOUNTAIN",
     "price": 300.0,
-    "cost_price": 195.0,
-    "mrp": 1500.0,
-    "stock_quantity": 100,
     "category": "Fountain"
   },
   {
@@ -634,9 +445,6 @@
     "name": "(SMALL FOUNTAIN) (1 Pce) EMOJI CRACKLING",
     "description": "1 PKT - (SMALL FOUNTAIN) (1 Pce) EMOJI CRACKLING",
     "price": 160.0,
-    "cost_price": 104.0,
-    "mrp": 800.0,
-    "stock_quantity": 100,
     "category": "Fountain"
   },
   {
@@ -644,9 +452,6 @@
     "name": "(1 Pce) PEACOCK",
     "description": "1 PKT - (1 Pce) PEACOCK",
     "price": 190.0,
-    "cost_price": 123.5,
-    "mrp": 950.0,
-    "stock_quantity": 100,
     "category": "Fountain"
   },
   {
@@ -654,9 +459,6 @@
     "name": "(RED, YELLOW & CRACKLING) (1 Pce) SHINING STARS",
     "description": "1 PKT - (RED, YELLOW & CRACKLING) (1 Pce) SHINING STARS",
     "price": 300.0,
-    "cost_price": 195.0,
-    "mrp": 1500.0,
-    "stock_quantity": 100,
     "category": "Fountain"
   },
   {
@@ -664,9 +466,6 @@
     "name": "(RED, YELLOW & CRACKLING) (1 Pce) LIVE SHOW SMALL",
     "description": "1 PKT - (RED, YELLOW & CRACKLING) (1 Pce) LIVE SHOW SMALL",
     "price": 150.0,
-    "cost_price": 97.5,
-    "mrp": 750.0,
-    "stock_quantity": 100,
     "category": "Fountain"
   },
   {
@@ -674,9 +473,6 @@
     "name": "(UV PACK) (1 Pce) BADA PEACOCK MEGA",
     "description": "1 PKT - (UV PACK) (1 Pce) BADA PEACOCK MEGA",
     "price": 450.0,
-    "cost_price": 292.5,
-    "mrp": 2250.0,
-    "stock_quantity": 100,
     "category": "Fountain"
   },
   {
@@ -684,9 +480,6 @@
     "name": "(MULTICOLOUR) (5 PcS) MAGIC SPRING",
     "description": "1 PKT - (MULTICOLOUR) (5 PcS) MAGIC SPRING",
     "price": 180.0,
-    "cost_price": 117.0,
-    "mrp": 900.0,
-    "stock_quantity": 100,
     "category": "Fountain"
   },
   {
@@ -694,9 +487,6 @@
     "name": "(1 Pce) 5 CRAZY CRACKLING",
     "description": "1 PKT - (1 Pce) 5 CRAZY CRACKLING",
     "price": 200.0,
-    "cost_price": 130.0,
-    "mrp": 1000.0,
-    "stock_quantity": 100,
     "category": "Fountain"
   },
   {
@@ -704,9 +494,6 @@
     "name": "(MULTICOLOUR 3 Pcs) (1 Pce) COLOUR SMOKE",
     "description": "1 PKT - (MULTICOLOUR 3 Pcs) (1 Pce) COLOUR SMOKE",
     "price": 205.0,
-    "cost_price": 133.25,
-    "mrp": 1025.0,
-    "stock_quantity": 100,
     "category": "Kids Special"
   },
   {
@@ -714,9 +501,6 @@
     "name": "(OLA VEDI 25 PCS) (1 Pce) BLACK & WHITE",
     "description": "1 PKT - (OLA VEDI 25 PCS) (1 Pce) BLACK & WHITE",
     "price": 180.0,
-    "cost_price": 117.0,
-    "mrp": 900.0,
-    "stock_quantity": 100,
     "category": "Kids Special"
   },
   {
@@ -724,9 +508,6 @@
     "name": "(3 Pcs) (1 Pce) PARTY MARRIAGE",
     "description": "1 PKT - (3 Pcs) (1 Pce) PARTY MARRIAGE",
     "price": 165.0,
-    "cost_price": 107.25,
-    "mrp": 825.0,
-    "stock_quantity": 100,
     "category": "Kids Special"
   },
   {
@@ -734,9 +515,6 @@
     "name": "(3 Pcs) (1 Pce) MONEY BLAST",
     "description": "1 PKT - (3 Pcs) (1 Pce) MONEY BLAST",
     "price": 190.0,
-    "cost_price": 123.5,
-    "mrp": 950.0,
-    "stock_quantity": 100,
     "category": "Kids Special"
   },
   {
@@ -744,9 +522,6 @@
     "name": "(MULTICOLOUR 5 Pcs) (1 Pce) DISCO SHOWER",
     "description": "1 PKT - (MULTICOLOUR 5 Pcs) (1 Pce) DISCO SHOWER",
     "price": 100.0,
-    "cost_price": 65.0,
-    "mrp": 500.0,
-    "stock_quantity": 100,
     "category": "Kids Special"
   },
   {
@@ -754,9 +529,6 @@
     "name": "(BIG CHIT PUT) (10 PcS) DHAAM DHOOM",
     "description": "1 PKT - (BIG CHIT PUT) (10 PcS) DHAAM DHOOM",
     "price": 70.0,
-    "cost_price": 45.5,
-    "mrp": 350.0,
-    "stock_quantity": 100,
     "category": "Kids Special"
   },
   {
@@ -764,9 +536,6 @@
     "name": "20 DELUXE",
     "description": "1 PKT - 20 DELUXE",
     "price": 40.0,
-    "cost_price": 26.0,
-    "mrp": 200.0,
-    "stock_quantity": 100,
     "category": "Deluxe Crackers ( Big )"
   },
   {
@@ -774,9 +543,6 @@
     "name": "24 DELUXE",
     "description": "1 PKT - 24 DELUXE",
     "price": 50.0,
-    "cost_price": 32.5,
-    "mrp": 250.0,
-    "stock_quantity": 100,
     "category": "Deluxe Crackers ( Big )"
   },
   {
@@ -784,9 +550,6 @@
     "name": "28 DELUXE",
     "description": "1 PKT - 28 DELUXE",
     "price": 60.0,
-    "cost_price": 39.0,
-    "mrp": 300.0,
-    "stock_quantity": 100,
     "category": "Deluxe Crackers ( Big )"
   },
   {
@@ -794,9 +557,6 @@
     "name": "32 DELUXE",
     "description": "1 PKT - 32 DELUXE",
     "price": 70.0,
-    "cost_price": 45.5,
-    "mrp": 350.0,
-    "stock_quantity": 100,
     "category": "Deluxe Crackers ( Big )"
   },
   {
@@ -804,9 +564,6 @@
     "name": "40 DELUXE",
     "description": "1 PKT - 40 DELUXE",
     "price": 80.0,
-    "cost_price": 52.0,
-    "mrp": 400.0,
-    "stock_quantity": 100,
     "category": "Deluxe Crackers ( Big )"
   },
   {
@@ -814,9 +571,6 @@
     "name": "50 DELUXE",
     "description": "1 PKT - 50 DELUXE",
     "price": 100.0,
-    "cost_price": 65.0,
-    "mrp": 500.0,
-    "stock_quantity": 100,
     "category": "Deluxe Crackers ( Big )"
   },
   {
@@ -824,9 +578,6 @@
     "name": "100 DELUXE",
     "description": "1 PKT - 100 DELUXE",
     "price": 200.0,
-    "cost_price": 130.0,
-    "mrp": 1000.0,
-    "stock_quantity": 100,
     "category": "Deluxe Crackers ( Big )"
   },
   {
@@ -834,9 +585,6 @@
     "name": "1000 WALA",
     "description": "1 PKT - 1000 WALA",
     "price": 160.0,
-    "cost_price": 104.0,
-    "mrp": 800.0,
-    "stock_quantity": 100,
     "category": "Garland ( Half Count )"
   },
   {
@@ -844,9 +592,6 @@
     "name": "2000 WALA",
     "description": "1 PKT - 2000 WALA",
     "price": 320.0,
-    "cost_price": 208.0,
-    "mrp": 1600.0,
-    "stock_quantity": 100,
     "category": "Garland ( Half Count )"
   },
   {
@@ -854,9 +599,6 @@
     "name": "3000 WALA",
     "description": "1 PKT - 3000 WALA",
     "price": 480.0,
-    "cost_price": 312.0,
-    "mrp": 2400.0,
-    "stock_quantity": 100,
     "category": "Garland ( Half Count )"
   },
   {
@@ -864,9 +606,6 @@
     "name": "5000 WALA",
     "description": "1 PKT - 5000 WALA",
     "price": 800.0,
-    "cost_price": 520.0,
-    "mrp": 4000.0,
-    "stock_quantity": 100,
     "category": "Garland ( Half Count )"
   },
   {
@@ -874,9 +613,6 @@
     "name": "10000 WALA",
     "description": "1 PKT - 10000 WALA",
     "price": 1600.0,
-    "cost_price": 1040.0,
-    "mrp": 8000.0,
-    "stock_quantity": 100,
     "category": "Garland ( Half Count )"
   },
   {
@@ -884,9 +620,6 @@
     "name": "1OO WALA",
     "description": "1 PKT - 1OO WALA",
     "price": 50.0,
-    "cost_price": 32.5,
-    "mrp": 250.0,
-    "stock_quantity": 100,
     "category": "Garland ( Full Count )"
   },
   {
@@ -894,9 +627,6 @@
     "name": "200 WALA",
     "description": "1 PKT - 200 WALA",
     "price": 100.0,
-    "cost_price": 65.0,
-    "mrp": 500.0,
-    "stock_quantity": 100,
     "category": "Garland ( Full Count )"
   },
   {
@@ -904,9 +634,6 @@
     "name": "300 WALA",
     "description": "1 PKT - 300 WALA",
     "price": 140.0,
-    "cost_price": 91.0,
-    "mrp": 700.0,
-    "stock_quantity": 100,
     "category": "Garland ( Full Count )"
   },
   {
@@ -914,9 +641,6 @@
     "name": "600 WALA",
     "description": "1 PKT - 600 WALA",
     "price": 260.0,
-    "cost_price": 169.0,
-    "mrp": 1300.0,
-    "stock_quantity": 100,
     "category": "Garland ( Full Count )"
   },
   {
@@ -924,9 +648,6 @@
     "name": "1000 WALA",
     "description": "1 PKT - 1000 WALA",
     "price": 300.0,
-    "cost_price": 195.0,
-    "mrp": 1500.0,
-    "stock_quantity": 100,
     "category": "Garland ( Full Count )"
   },
   {
@@ -934,9 +655,6 @@
     "name": "2000 WALA",
     "description": "1 PKT - 2000 WALA",
     "price": 600.0,
-    "cost_price": 390.0,
-    "mrp": 3000.0,
-    "stock_quantity": 100,
     "category": "Garland ( Full Count )"
   },
   {
@@ -944,9 +662,6 @@
     "name": "3000 WALA",
     "description": "1 PKT - 3000 WALA",
     "price": 900.0,
-    "cost_price": 585.0,
-    "mrp": 4500.0,
-    "stock_quantity": 100,
     "category": "Garland ( Full Count )"
   },
   {
@@ -954,9 +669,6 @@
     "name": "5000 WALA",
     "description": "1 PKT - 5000 WALA",
     "price": 1500.0,
-    "cost_price": 975.0,
-    "mrp": 7500.0,
-    "stock_quantity": 100,
     "category": "Garland ( Full Count )"
   },
   {
@@ -964,9 +676,6 @@
     "name": "10000 WALA",
     "description": "1 PKT - 10000 WALA",
     "price": 3000.0,
-    "cost_price": 1950.0,
-    "mrp": 15000.0,
-    "stock_quantity": 100,
     "category": "Garland ( Full Count )"
   },
   {
@@ -974,9 +683,6 @@
     "name": "(6 VARIETIES) (1 Pce) 2\" FANCY",
     "description": "1 PKT - (6 VARIETIES) (1 Pce) 2\" FANCY",
     "price": 140.0,
-    "cost_price": 91.0,
-    "mrp": 700.0,
-    "stock_quantity": 100,
     "category": "Aerial Novelties ( Single Pipe )"
   },
   {
@@ -984,9 +690,6 @@
     "name": "2 1/2\" FANCY (6 VARIETIES) (1 Pce)",
     "description": "1 PKT - 2 1/2\" FANCY (6 VARIETIES) (1 Pce)",
     "price": 170.0,
-    "cost_price": 110.5,
-    "mrp": 850.0,
-    "stock_quantity": 100,
     "category": "Aerial Novelties ( Single Pipe )"
   },
   {
@@ -994,9 +697,6 @@
     "name": "3 1/2\" FANCY (UV PACK) (6 VARIETIES) (1 Pce)",
     "description": "1 PKT - 3 1/2\" FANCY (UV PACK) (6 VARIETIES) (1 Pce)",
     "price": 300.0,
-    "cost_price": 195.0,
-    "mrp": 1500.0,
-    "stock_quantity": 100,
     "category": "Aerial Novelties ( Single Pipe )"
   },
   {
@@ -1004,9 +704,6 @@
     "name": "4\" FANCY (6 VARIETIES) (1 Pce)",
     "description": "1 PKT - 4\" FANCY (6 VARIETIES) (1 Pce)",
     "price": 400.0,
-    "cost_price": 260.0,
-    "mrp": 2000.0,
-    "stock_quantity": 100,
     "category": "Aerial Novelties ( Single Pipe )"
   },
   {
@@ -1014,9 +711,6 @@
     "name": "4 DOUBLE BALL FANCY (6 VARIETIES) (1 Pce)",
     "description": "1 PKT - 4 DOUBLE BALL FANCY (6 VARIETIES) (1 Pce)",
     "price": 500.0,
-    "cost_price": 325.0,
-    "mrp": 2500.0,
-    "stock_quantity": 100,
     "category": "Aerial Novelties ( Single Pipe )"
   },
   {
@@ -1024,9 +718,6 @@
     "name": "4 FANCY WINDOW (2 Pcs) (4 VARIETIES (2 Pce)",
     "description": "1 PKT - 4 FANCY WINDOW (2 Pcs) (4 VARIETIES (2 Pce)",
     "price": 750.0,
-    "cost_price": 487.5,
-    "mrp": 3750.0,
-    "stock_quantity": 100,
     "category": "Aerial Novelties ( Single Pipe )"
   },
   {
@@ -1034,9 +725,6 @@
     "name": "4\" NAYAGARA FALLS PIPE GOLD (1 pce)",
     "description": "1 PKT - 4\" NAYAGARA FALLS PIPE GOLD (1 pce)",
     "price": 430.0,
-    "cost_price": 279.5,
-    "mrp": 2150.0,
-    "stock_quantity": 100,
     "category": "Aerial Novelties ( Single Pipe )"
   },
   {
@@ -1044,9 +732,6 @@
     "name": "(MULTICOLOUR UV PACK) 30 SHOT",
     "description": "1 PKT - (MULTICOLOUR UV PACK) 30 SHOT",
     "price": 400.0,
-    "cost_price": 260.0,
-    "mrp": 2000.0,
-    "stock_quantity": 100,
     "category": "Fancy Repeating Shots"
   },
   {
@@ -1054,9 +739,6 @@
     "name": "(MULTICOLOUR UV PACK) 60 SHOT",
     "description": "1 PKT - (MULTICOLOUR UV PACK) 60 SHOT",
     "price": 800.0,
-    "cost_price": 520.0,
-    "mrp": 4000.0,
-    "stock_quantity": 100,
     "category": "Fancy Repeating Shots"
   },
   {
@@ -1064,9 +746,6 @@
     "name": "(MULTICOLOUR UV PACK) 120 SHOT",
     "description": "1 PKT - (MULTICOLOUR UV PACK) 120 SHOT",
     "price": 1600.0,
-    "cost_price": 1040.0,
-    "mrp": 8000.0,
-    "stock_quantity": 100,
     "category": "Fancy Repeating Shots"
   },
   {
@@ -1074,9 +753,6 @@
     "name": "(MULTICOLOUR) 240 SHOT",
     "description": "1 PKT - (MULTICOLOUR) 240 SHOT",
     "price": 3200.0,
-    "cost_price": 2080.0,
-    "mrp": 16000.0,
-    "stock_quantity": 100,
     "category": "Fancy Repeating Shots"
   },
   {
@@ -1084,9 +760,6 @@
     "name": "(5 PCS) 7 SHOT",
     "description": "1 PKT - (5 PCS) 7 SHOT",
     "price": 130.0,
-    "cost_price": 84.5,
-    "mrp": 650.0,
-    "stock_quantity": 100,
     "category": "Fancy Multi Shots"
   },
   {
@@ -1094,9 +767,6 @@
     "name": "(DELUXE) (UV) (1 PCS) 12 SHOT COLOUR BOMB",
     "description": "1 PKT - (DELUXE) (UV) (1 PCS) 12 SHOT COLOUR BOMB",
     "price": 190.0,
-    "cost_price": 123.5,
-    "mrp": 950.0,
-    "stock_quantity": 100,
     "category": "Fancy Multi Shots"
   },
   {
@@ -1104,9 +774,6 @@
     "name": "(RED & YELLOW) (UV) (1 PCS) 12 SHOT",
     "description": "1 PKT - (RED & YELLOW) (UV) (1 PCS) 12 SHOT",
     "price": 200.0,
-    "cost_price": 130.0,
-    "mrp": 1000.0,
-    "stock_quantity": 100,
     "category": "Fancy Multi Shots"
   },
   {
@@ -1114,9 +781,6 @@
     "name": "(CRACKLING) (1 PCS) SKY WAR",
     "description": "1 PKT - (CRACKLING) (1 PCS) SKY WAR",
     "price": 210.0,
-    "cost_price": 136.5,
-    "mrp": 1050.0,
-    "stock_quantity": 100,
     "category": "Fancy Multi Shots"
   },
   {
@@ -1124,9 +788,6 @@
     "name": "(DELUXE) (1 PCS) 25 SHOT",
     "description": "1 PKT - (DELUXE) (1 PCS) 25 SHOT",
     "price": 350.0,
-    "cost_price": 227.5,
-    "mrp": 1750.0,
-    "stock_quantity": 100,
     "category": "Fancy Multi Shots"
   },
   {
@@ -1134,9 +795,6 @@
     "name": "(10 PCS) SKY SHOT",
     "description": "1 PKT - (10 PCS) SKY SHOT",
     "price": 120.0,
-    "cost_price": 78.0,
-    "mrp": 600.0,
-    "stock_quantity": 100,
     "category": "Fancy Multi Shots"
   },
   {
@@ -1144,9 +802,6 @@
     "name": "(10 Pcs) SKY SHOT CRACKLING",
     "description": "1 PKT - (10 Pcs) SKY SHOT CRACKLING",
     "price": 140.0,
-    "cost_price": 91.0,
-    "mrp": 700.0,
-    "stock_quantity": 100,
     "category": "Fancy Multi Shots"
   },
   {
@@ -1154,9 +809,6 @@
     "name": "(6 Pcs) JUNIPER WINDOW PACK",
     "description": "1 PKT - (6 Pcs) JUNIPER WINDOW PACK",
     "price": 125.0,
-    "cost_price": 81.25,
-    "mrp": 625.0,
-    "stock_quantity": 100,
     "category": "Fancy Multi Shots"
   },
   {
@@ -1164,9 +816,6 @@
     "name": "GOLDEN INGOT WINDOW PACK",
     "description": "1 PKT - GOLDEN INGOT WINDOW PACK",
     "price": 140.0,
-    "cost_price": 91.0,
-    "mrp": 700.0,
-    "stock_quantity": 100,
     "category": "Fancy Multi Shots"
   },
   {
@@ -1174,9 +823,6 @@
     "name": "7 CM AMBER ELECTRIC",
     "description": "1 PKT - 7 CM AMBER ELECTRIC",
     "price": 10.0,
-    "cost_price": 6.5,
-    "mrp": 50.0,
-    "stock_quantity": 100,
     "category": "7 CM Sparklers"
   },
   {
@@ -1184,9 +830,6 @@
     "name": "7 CM CRACKLING",
     "description": "1 PKT - 7 CM CRACKLING",
     "price": 12.0,
-    "cost_price": 7.8,
-    "mrp": 60.0,
-    "stock_quantity": 100,
     "category": "7 CM Sparklers"
   },
   {
@@ -1194,9 +837,6 @@
     "name": "7 CM EMEROLD GREEN",
     "description": "1 PKT - 7 CM EMEROLD GREEN",
     "price": 14.0,
-    "cost_price": 9.1,
-    "mrp": 70.0,
-    "stock_quantity": 100,
     "category": "7 CM Sparklers"
   },
   {
@@ -1204,9 +844,6 @@
     "name": "7 CM CHERRY RED",
     "description": "1 PKT - 7 CM CHERRY RED",
     "price": 16.0,
-    "cost_price": 10.4,
-    "mrp": 80.0,
-    "stock_quantity": 100,
     "category": "7 CM Sparklers"
   },
   {
@@ -1214,9 +851,6 @@
     "name": "7 CM KRACK JACK",
     "description": "1 PKT - 7 CM KRACK JACK",
     "price": 15.0,
-    "cost_price": 9.75,
-    "mrp": 75.0,
-    "stock_quantity": 100,
     "category": "7 CM Sparklers"
   },
   {
@@ -1224,9 +858,6 @@
     "name": "10 CM AMBER ELECTRIC",
     "description": "1 PKT - 10 CM AMBER ELECTRIC",
     "price": 18.0,
-    "cost_price": 11.7,
-    "mrp": 90.0,
-    "stock_quantity": 100,
     "category": "10 CM Sparklers"
   },
   {
@@ -1234,9 +865,6 @@
     "name": "10 CM CRACKLING",
     "description": "1 PKT - 10 CM CRACKLING",
     "price": 20.0,
-    "cost_price": 13.0,
-    "mrp": 100.0,
-    "stock_quantity": 100,
     "category": "10 CM Sparklers"
   },
   {
@@ -1244,9 +872,6 @@
     "name": "10 CM EMEROLD GREEN",
     "description": "1 PKT - 10 CM EMEROLD GREEN",
     "price": 22.0,
-    "cost_price": 14.3,
-    "mrp": 110.0,
-    "stock_quantity": 100,
     "category": "10 CM Sparklers"
   },
   {
@@ -1254,9 +879,6 @@
     "name": "10 CM CHERRY RED",
     "description": "1 PKT - 10 CM CHERRY RED",
     "price": 28.0,
-    "cost_price": 18.2,
-    "mrp": 140.0,
-    "stock_quantity": 100,
     "category": "10 CM Sparklers"
   },
   {
@@ -1264,9 +886,6 @@
     "name": "10 CM JICK JACK",
     "description": "1 PKT - 10 CM JICK JACK",
     "price": 24.0,
-    "cost_price": 15.6,
-    "mrp": 120.0,
-    "stock_quantity": 100,
     "category": "10 CM Sparklers"
   },
   {
@@ -1274,9 +893,6 @@
     "name": "10 CM COCKTAIL",
     "description": "1 PKT - 10 CM COCKTAIL",
     "price": 26.0,
-    "cost_price": 16.9,
-    "mrp": 130.0,
-    "stock_quantity": 100,
     "category": "10 CM Sparklers"
   },
   {
@@ -1284,9 +900,6 @@
     "name": "12 CM AMBER ELECTRIC",
     "description": "1 PKT - 12 CM AMBER ELECTRIC",
     "price": 30.0,
-    "cost_price": 19.5,
-    "mrp": 150.0,
-    "stock_quantity": 100,
     "category": "12 CM Sparklers"
   },
   {
@@ -1294,9 +907,6 @@
     "name": "12 CM CRACKLING",
     "description": "1 PKT - 12 CM CRACKLING",
     "price": 32.0,
-    "cost_price": 20.8,
-    "mrp": 160.0,
-    "stock_quantity": 100,
     "category": "12 CM Sparklers"
   },
   {
@@ -1304,9 +914,6 @@
     "name": "12 CM EMEROLD GREEN",
     "description": "1 PKT - 12 CM EMEROLD GREEN",
     "price": 34.0,
-    "cost_price": 22.1,
-    "mrp": 170.0,
-    "stock_quantity": 100,
     "category": "12 CM Sparklers"
   },
   {
@@ -1314,9 +921,6 @@
     "name": "12 CM CHERRY RED",
     "description": "1 PKT - 12 CM CHERRY RED",
     "price": 36.0,
-    "cost_price": 23.4,
-    "mrp": 180.0,
-    "stock_quantity": 100,
     "category": "12 CM Sparklers"
   },
   {
@@ -1324,9 +928,6 @@
     "name": "30 CM AMBER ELECTRIC",
     "description": "1 PKT - 30 CM AMBER ELECTRIC",
     "price": 40.0,
-    "cost_price": 26.0,
-    "mrp": 200.0,
-    "stock_quantity": 100,
     "category": "30 CM Sparklers"
   },
   {
@@ -1334,9 +935,6 @@
     "name": "30 CM CRACKLING",
     "description": "1 PKT - 30 CM CRACKLING",
     "price": 44.0,
-    "cost_price": 28.6,
-    "mrp": 220.0,
-    "stock_quantity": 100,
     "category": "30 CM Sparklers"
   },
   {
@@ -1344,9 +942,6 @@
     "name": "30 CM EMEROLD GREEN",
     "description": "1 PKT - 30 CM EMEROLD GREEN",
     "price": 48.0,
-    "cost_price": 31.2,
-    "mrp": 240.0,
-    "stock_quantity": 100,
     "category": "30 CM Sparklers"
   },
   {
@@ -1354,9 +949,6 @@
     "name": "30 CM CHERRY RED",
     "description": "1 PKT - 30 CM CHERRY RED",
     "price": 52.0,
-    "cost_price": 33.8,
-    "mrp": 260.0,
-    "stock_quantity": 100,
     "category": "30 CM Sparklers"
   },
   {
@@ -1364,9 +956,6 @@
     "name": "50 CM AMBER ELECTRIC",
     "description": "1 PKT - 50 CM AMBER ELECTRIC",
     "price": 160.0,
-    "cost_price": 104.0,
-    "mrp": 800.0,
-    "stock_quantity": 100,
     "category": "50 CM Sparklers"
   },
   {
@@ -1374,9 +963,6 @@
     "name": "50 CM CRACKLING",
     "description": "1 PKT - 50 CM CRACKLING",
     "price": 180.0,
-    "cost_price": 117.0,
-    "mrp": 900.0,
-    "stock_quantity": 100,
     "category": "50 CM Sparklers"
   },
   {
@@ -1384,9 +970,6 @@
     "name": "50 CM MIX-KIT",
     "description": "1 PKT - 50 CM MIX-KIT",
     "price": 200.0,
-    "cost_price": 130.0,
-    "mrp": 1000.0,
-    "stock_quantity": 100,
     "category": "50 CM Sparklers"
   },
   {
@@ -1394,9 +977,6 @@
     "name": "15 CM APPLE-AIR PACK",
     "description": "1 PKT - 15 CM APPLE-AIR PACK",
     "price": 200.0,
-    "cost_price": 130.0,
-    "mrp": 1000.0,
-    "stock_quantity": 100,
     "category": "New Significant Varities"
   },
   {
@@ -1404,9 +984,6 @@
     "name": "(Set of 3 tubes) 30 CM TRIPLET",
     "description": "1 PKT - (Set of 3 tubes) 30 CM TRIPLET",
     "price": 200.0,
-    "cost_price": 130.0,
-    "mrp": 1000.0,
-    "stock_quantity": 100,
     "category": "New Significant Varities"
   },
   {
@@ -1414,9 +991,6 @@
     "name": "WHIRL SPARKLERS",
     "description": "1 PKT - WHIRL SPARKLERS",
     "price": 200.0,
-    "cost_price": 130.0,
-    "mrp": 1000.0,
-    "stock_quantity": 100,
     "category": "New Significant Varities"
   },
   {
@@ -1424,9 +998,6 @@
     "name": "GANESH (16 ITEM BOX)",
     "description": "1 PKT - GANESH (16 ITEM BOX)",
     "price": 330.0,
-    "cost_price": 214.5,
-    "mrp": 330.0,
-    "stock_quantity": 100,
     "category": "Gift Box"
   },
   {
@@ -1434,9 +1005,6 @@
     "name": "TREAT (20 ITEM BOX)",
     "description": "1 PKT - TREAT (20 ITEM BOX)",
     "price": 400.0,
-    "cost_price": 260.0,
-    "mrp": 400.0,
-    "stock_quantity": 100,
     "category": "Gift Box"
   },
   {
@@ -1444,9 +1012,6 @@
     "name": "LEO (25 ITEM BOX)",
     "description": "1 PKT - LEO (25 ITEM BOX)",
     "price": 450.0,
-    "cost_price": 292.5,
-    "mrp": 450.0,
-    "stock_quantity": 100,
     "category": "Gift Box"
   },
   {
@@ -1454,9 +1019,6 @@
     "name": "LAXMI (30 ITEM BOX)",
     "description": "1 PKT - LAXMI (30 ITEM BOX)",
     "price": 550.0,
-    "cost_price": 357.5,
-    "mrp": 550.0,
-    "stock_quantity": 100,
     "category": "Gift Box"
   },
   {
@@ -1464,9 +1026,6 @@
     "name": "KGF (36 ITEM BOX)",
     "description": "1 PKT - KGF (36 ITEM BOX)",
     "price": 600.0,
-    "cost_price": 390.0,
-    "mrp": 600.0,
-    "stock_quantity": 100,
     "category": "Gift Box"
   },
   {
@@ -1474,9 +1033,6 @@
     "name": "PUBG (41 ITEM BOX)",
     "description": "1 PKT - PUBG (41 ITEM BOX)",
     "price": 800.0,
-    "cost_price": 520.0,
-    "mrp": 800.0,
-    "stock_quantity": 100,
     "category": "Gift Box"
   },
   {
@@ -1484,9 +1040,6 @@
     "name": "EVEREST (45 ITEM BOX)",
     "description": "1 PKT - EVEREST (45 ITEM BOX)",
     "price": 950.0,
-    "cost_price": 617.5,
-    "mrp": 950.0,
-    "stock_quantity": 100,
     "category": "Gift Box"
   },
   {
@@ -1494,9 +1047,6 @@
     "name": "BIG BOSS (51 ITEM BOX)",
     "description": "1 PKT - BIG BOSS (51 ITEM BOX)",
     "price": 1100.0,
-    "cost_price": 715.0,
-    "mrp": 1100.0,
-    "stock_quantity": 100,
     "category": "Gift Box"
   },
   {
@@ -1504,9 +1054,6 @@
     "name": "7 HILLS (60 ITEM BOX)",
     "description": "1 PKT - 7 HILLS (60 ITEM BOX)",
     "price": 1300.0,
-    "cost_price": 845.0,
-    "mrp": 1300.0,
-    "stock_quantity": 100,
     "category": "Gift Box"
   }
 ]
